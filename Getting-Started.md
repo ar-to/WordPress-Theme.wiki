@@ -125,6 +125,5 @@ The updated index.php should look like this
 At this point, refreshing the browser will show a header and footer of generic Wordpress info. To customize and change this new templates will be created that will overwrite index.php by hierarchy.
 Now create new template partials header.php and footer.php and add the code removed earlier. Inside header.php add `<!DOCTYPE html>` to `<body><h1>Header</h1>` and inside footer.php add `<?php wp_footer();?>` to `</html>`.
 
-Now the header will show the H1 tag and footer will be empty.
+Now the header will show the H1 tag and footer will be empty when previewed on the browser.
 
-###6.
