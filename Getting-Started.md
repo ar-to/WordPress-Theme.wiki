@@ -96,8 +96,9 @@ The updated index.php should look like this
 <?php get_footer(); ?>
 ```
 
-At this point, refreshing the browser will show a header and footer of generic Wordpress info *show pic*. 
+At this point, refreshing the browser will show a header and footer of generic Wordpress info. 
 
+![gs_basic](https://github.com/ar-to/WordPress-Theme/blob/master/tutorial-images/gs_basic.png)
 
 To customize and change these standard templates from wordpress the index.php needs to be overwritten using themplate hierarchy. Create new template partials header.php and footer.php and add the code removed earlier.
 
@@ -129,3 +130,5 @@ and footer.php should be
 ```
 
 Now the header will show the H1 tag and footer will be empty when previewed on the browser.
+
+![gs_basic2](https://github.com/ar-to/WordPress-Theme/blob/master/tutorial-images/gs_basic2.png)
