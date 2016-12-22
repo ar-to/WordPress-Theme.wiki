@@ -79,11 +79,12 @@ Inside index.php replace `<!DOCTYPE html>` to `<body><h1>Header</h1>` with
 <?php get_header(); ?>
 ```
 
-Inside index.php replace <!--jquery-->` to `</html>` with
+Inside index.php replace `<!--jquery-->` to `</html>` with
 
 ```php
 <?php get_footer(); ?>
 ```
+
 The updated index.php should look like this
 
 ```php
