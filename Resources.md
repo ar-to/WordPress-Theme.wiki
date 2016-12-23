@@ -32,3 +32,25 @@ Post Formats
 
 Pagination
  - [Wordpress Codex](https://codex.wordpress.org/Pagination)
+
+Get directories:
+
+```php
+  <?php echo get_stylesheet_directory_uri(); ?>/css<br>
+    <?php echo get_template_directory_uri()?><br>
+    <?php echo get_stylesheet_directory()?><br>
+    <?php echo bloginfo('stylesheet_directory'); ?><br>
+    <?php echo plugin_dir_url(__FILE__);?>
+```
+
+http://example.dev/wp-content/themes/basictheme/css
+
+http://example.dev/wp-content/themes/basictheme
+
+/Users/arielguzman/mampsites/1stBootstrapToWP/wp-content/themes/basictheme
+
+http://example.dev/wp-content/themes/basictheme
+
+http://example.dev/wp-content/plugins/Users/arielguzman/mampsites/1stBootstrapToWP/wp-content/themes/basictheme/
+
+
