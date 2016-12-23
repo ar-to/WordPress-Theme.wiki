@@ -12,3 +12,5 @@ This wiki outlines my process in making this theme. It may help anyone else that
  - [Header.php](https://github.com/ar-to/WordPress-Theme/wiki/header.php)
  - [Footer.php](https://github.com/ar-to/WordPress-Theme/wiki/footer.php)
  - [Functions.php](https://github.com/ar-to/WordPress-Theme/wiki/functions.php)
+- Plugin Development --Though this wiki is mostly about basic Theme development I wanted to include some information about plugins since some functions may be better inside a plugin than a theme. *I may be moving this information to its own wiki whenever I get into more plugin development.*
+ - Plugin Resources --Usefule site for plugin development
