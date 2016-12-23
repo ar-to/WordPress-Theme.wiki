@@ -1,8 +1,4 @@
-##This file outlines my process in making this theme
-####It may help anyone else that is just starting outlines
-######*Don't forget to preview in browser after each step. It helps track progress and even find issues.*
-
-The process can be outlined in the following:
+The getting started process can be outlined in the following:
 
 1. Create theme folder "name"
 2. Create index.php & style.css
