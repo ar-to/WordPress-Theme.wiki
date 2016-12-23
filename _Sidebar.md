@@ -6,5 +6,6 @@ Theme Dev Tutorials
 - [Functions.php](https://github.com/ar-to/WordPress-Theme/wiki/Functions.php)
 - Extras
  - [Post Pagination](https://github.com/ar-to/WordPress-Theme/wiki/Post-Pagination)
+
 Plugin Dev Tutorials
 - [Plugin Getting Started](https://github.com/ar-to/WordPress-Theme/wiki/Plugin-Getting-Started)
