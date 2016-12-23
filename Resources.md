@@ -5,6 +5,9 @@
 Videos:
 [LearnMoreCode tutorial](https://www.youtube.com/watch?v=k7olvEeBM2I&index=3&list=PLpcSpRrAaOaqMA4RdhSnnNcaqOVpX7qi5)
 
+General Wordpress Reference:
+ - [developer.wordpress.org](https://developer.wordpress.org/reference/)
+
 Theme Development:
  - [Wordpress Codex](https://codex.wordpress.org/Theme_Development)
 
