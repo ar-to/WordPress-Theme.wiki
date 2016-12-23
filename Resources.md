@@ -26,3 +26,6 @@ Loop & Loop template tags
 
 Post Formats
  - [Wordpress Codex](https://codex.wordpress.org/Post_Formats)
+
+Pagination
+ - [Wordpress Codex](https://codex.wordpress.org/Pagination)
