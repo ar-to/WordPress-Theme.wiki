@@ -8,7 +8,7 @@ The getting started process can be outlined in the following:
 
 ###1.Folder name: basictheme
 ###2.Index.php & style.css
-- index.php
+Create a basic index.php with the following code
 
 ```html
 <!DOCTYPE html>
@@ -24,7 +24,9 @@ The getting started process can be outlined in the following:
 <body>
   <h1>Header</h1>
 <div class="container">
+<div class="row">
 <div class="col-md-12 well"><h1 class="text-center">Hello World!!</h1></div>
+</div>
 </div>
 <!--jquery-->
 <script   src="https://code.jquery.com/jquery-3.1.1.min.js"   integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8="   crossorigin="anonymous"></script>
@@ -87,7 +89,9 @@ The updated index.php should look like this
 <?php get_header(); ?>
 
 <div class="container">
+<div class="row">
 <div class="col-md-12 well"><h1 class="text-center">Hello World!!</h1></div>
+</div>
 </div>
 <?php get_footer(); ?>
 ```
