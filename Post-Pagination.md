@@ -5,8 +5,8 @@ Refer to [Resources] for links and website about pagination.There are a couple o
 Add
 
 ```php
-      <p><?php next_posts_link( 'Previous' ); ?></p>
-      <p><?php previous_posts_link( 'Next' ); ?></p>
+      <p><?php next_posts_link( '&laquo; Previous' ); ?></p>
+      <p><?php previous_posts_link( 'Next &raquo;' ); ?></p>
 ```
 
 before or after `while()` loop inside index.php or other template. This method still shows a previous link on the last post and next link on the first. It can also be placed inside `<nav>` tags.
