@@ -6,6 +6,9 @@ This wiki outlines my process in making this theme. It may help anyone else that
 
 - README --basic introduction
 - [Resources](https://github.com/ar-to/WordPress-Theme/wiki/Resources) --usefule websites for Wordpress Theme development
-- Tutorial --If you are new like me, feel free to read step-by-step instructions for making this theme. 
+- Tutorial --If you are new like me, feel free to read step-by-step instructions for making this theme.Tutorials build on previous one, so I will only be repeating information when I think it helps. 
  - [Getting Started](https://github.com/ar-to/WordPress-Theme/wiki/Getting-Started) --Learn to set up a basic theme layout and templates.
  - [Loop](https://github.com/ar-to/WordPress-Theme/wiki/Loop) --Basic loop code to add post content inside index.php
+ - [Header.php](https://github.com/ar-to/WordPress-Theme/wiki/header.php)
+ - [Footer.php](https://github.com/ar-to/WordPress-Theme/wiki/footer.php)
+ - [Functions.php](https://github.com/ar-to/WordPress-Theme/wiki/functions.php)
