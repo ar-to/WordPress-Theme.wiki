@@ -13,8 +13,15 @@ Template Files:
 
 Template Tags:
  - [developer.wordpress.org](https://developer.wordpress.org/themes/basics/template-tags/)
+ - [Wordpress Codex](https://codex.wordpress.org/Template_Tags)
 
 Useful Tutorials Online:
  - Tania Rascia Articles
   - [Article 1](https://www.taniarascia.com/developing-a-wordpress-theme-from-scratch/)
   - [Article 2](https://www.taniarascia.com/wordpress-from-scratch-part-two/)
+
+Loop & Loop template tags 
+ - [developer.wordpress.org](https://developer.wordpress.org/themes/basics/the-loop/)
+
+Post Formats
+ - [Wordpress Codex](https://codex.wordpress.org/Post_Formats)
