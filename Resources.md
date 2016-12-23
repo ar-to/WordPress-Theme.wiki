@@ -22,6 +22,7 @@ Useful Tutorials Online:
 
 Loop & Loop template tags 
  - [developer.wordpress.org](https://developer.wordpress.org/themes/basics/the-loop/)
+ - [WpBeginner](http://www.wpbeginner.com/wp-themes/how-to-display-any-number-of-posts-in-a-wordpress-loop/)
 
 Post Formats
  - [Wordpress Codex](https://codex.wordpress.org/Post_Formats)
