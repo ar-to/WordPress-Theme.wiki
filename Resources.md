@@ -2,8 +2,10 @@
 
 [Bootstrap](http://getbootstrap.com)
 
-Videos:
-[LearnMoreCode tutorial](https://www.youtube.com/watch?v=k7olvEeBM2I&index=3&list=PLpcSpRrAaOaqMA4RdhSnnNcaqOVpX7qi5)
+Additional Tutorials
+ - Videos:
+[LearnMoreCode tutorial](https://www.youtube.com/watch?v=k7olvEeBM2I&index=3&list=PLpcSpRrAaOaqMA4RdhSnnNcaqOVpX7qi5), [Sunset Theme Tutorial](https://www.youtube.com/playlist?list=PLriKzYyLb28kpEnFFi9_vJWPf5-_7d3rX)
+ - [Sunset Theme Tutorial repository](https://github.com/Alecaddd/Sunset-theme)
 
 General Wordpress Reference:
  - [developer.wordpress.org](https://developer.wordpress.org/reference/)
