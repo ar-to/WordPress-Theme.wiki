@@ -1,5 +1,7 @@
 ##Resources
 
+See [Plugin Resources](https://github.com/ar-to/Wordpress-Plugin/wiki/Resources) for more info if needed.
+
 [Bootstrap](http://getbootstrap.com)
 
 Additional Tutorials
