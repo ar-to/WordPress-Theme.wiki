@@ -40,9 +40,12 @@ Get directories:
     <?php echo get_template_directory_uri()?><br>
     <?php echo get_stylesheet_directory()?><br>
     <?php echo bloginfo('stylesheet_directory'); ?><br>
-    <?php echo plugin_dir_url(__FILE__);?>
+    <?php echo plugin_dir_url();?>
 ```
 
+These return the following 
+
+```html
 http://example.dev/wp-content/themes/basictheme/css
 
 http://example.dev/wp-content/themes/basictheme
@@ -51,6 +54,6 @@ http://example.dev/wp-content/themes/basictheme
 
 http://example.dev/wp-content/themes/basictheme
 
-http://example.dev/wp-content/plugins/Users/arielguzman/mampsites/1stBootstrapToWP/wp-content/themes/basictheme/
+http://example.dev/wp-content/plugins/
 
-
+```
