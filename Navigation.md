@@ -33,3 +33,23 @@ Now a new menu can be created but it will not change the menu pages from above. 
 ```php
 <?php wp_nav_menu( array( 'theme_location' => 'header-menu' ) ); ?>
 ```
+
+To style follow [wp_nav_menu()](https://developer.wordpress.org/reference/functions/wp_nav_menu/), [wpbeginner](http://www.wpbeginner.com/wp-themes/how-to-style-wordpress-navigation-menus/). With `wp_nav_menu()` its possible to add custom classes and ids for the menu. Another option is to wrap the php code inside a `<nav>` tag. Then use developer tools inside the browser.
+
+```php
+<nav class="site-nav">
+<?php wp_nav_menu( array( 'theme_location' => 'header-menu' ) ); ?>
+</nav>
+```
+
+Because I used Bootstrap it will look like this to make it responsive
+
+```php
+<div class="container">
+  <div class="row">
+    <nav class="site-nav">
+    <?php wp_nav_menu( array( 'theme_location' => 'header-menu' ) ); ?>
+    </nav>
+  </div>
+</div>
+```
