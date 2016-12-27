@@ -1,4 +1,4 @@
-The feature image or post thumbnail can be added for all post types using the following inside functions.php. See [codex](https://developer.wordpress.org/reference/functions/add_theme_support/),[developer.wordpress](https://developer.wordpress.org/themes/basics/theme-functions/),[wpbeginner](http://www.wpbeginner.com/beginners-guide/how-to-add-featured-image-or-post-thumbnails-in-wordpress/), [add_image_size()](http://www.wpbeginner.com/wp-tutorials/how-to-create-additional-image-sizes-in-wordpress/) for more information.
+The feature image or post thumbnail can be added for all post types using the following inside functions.php. See [codex](https://developer.wordpress.org/reference/functions/add_theme_support/),[developer.wordpress](https://developer.wordpress.org/themes/basics/theme-functions/),[wpbeginner](http://www.wpbeginner.com/beginners-guide/how-to-add-featured-image-or-post-thumbnails-in-wordpress/), [image sizes](http://www.wpbeginner.com/wp-tutorials/how-to-create-additional-image-sizes-in-wordpress/), [add_image_size()](https://developer.wordpress.org/reference/functions/add_image_size/) for more information.
 
 ```php
 add_theme_support( 'post-thumbnails' );
@@ -25,6 +25,5 @@ The size of the thumbnail can be changed by using the following inside functions
 ```php
 set_post_thumbnail_size( 50, 50);
 ```
-
 
 
