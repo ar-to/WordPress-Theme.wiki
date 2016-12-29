@@ -46,7 +46,7 @@ Or the following to use on a specific template or templates
 add_image_size( 'index-thumbnail', 120, 100, true );
 ```
 
-Unfortunately, this does not work if an image needs to be responsive or have custom styling such as add the url to `background-image:url();`. To do this the image needs to be called and then echoed into the inline style. Since I used Bootstrap the top div has a a column and a well class to help position and identify the image better. I added this code before the loop.
+Unfortunately, this does not work if an image needs to be responsive or have custom styling such as add the url to `background-image:url();`. To do this the image needs to be called and then echoed into the inline style. Since I used Bootstrap the top div has a a column and a well class to help position and identify the image better. I added this code before the loop. The `<p>` tag is simply in to show an element on top of the image and for future styling if desired.
 
 ```php
 <div class="col-md-12 well">
