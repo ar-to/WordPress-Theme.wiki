@@ -46,7 +46,7 @@ Or the following to use on a specific template or templates
 add_image_size( 'index-thumbnail', 120, 100, true );
 ```
 
-Unfortunately, this does not work if an image needs to be responsive or have custom styling such as add the url to `background-image:url();`. To do this the image needs to be called and then echoed into the inline style. Since I used Bootstrap the top div has a a column and a well class to help position and identify the image better. I added this code before the loop. The `<p>` tag is simply in to show an element on top of the image and for future styling if desired.
+Unfortunately, this does not work if an image needs to be responsive or have custom styling such as add the url to `background-image:url();`. To do this the image needs to be called and then echoed into the inline style. Since I used Bootstrap the top div has a a column and a well class to help position and identify the image better. I added this code before the loop. The `<p>` tag is simply in to show an element on top of the image and for future styling if desired. Refer to [stack exchange](http://wordpress.stackexchange.com/questions/115954/featured-image-as-background-image-on-pages), [wp_get_attachment_image_src()](https://developer.wordpress.org/reference/functions/wp_get_attachment_image_src/), and [get_post_thumbnail_id()](https://developer.wordpress.org/reference/functions/get_post_thumbnail_id/) for help on this.
 
 ```php
 <div class="col-md-12 well">
@@ -83,4 +83,3 @@ Other code that may help but my test did not yield what I needed
       <div id="custom-bg" style="background-image: url('http://example.dev/wp-content/uploads/2016/12/bg_02.jpg');"></div>
     </div>
 ```
-
