@@ -4,10 +4,16 @@ Here I will create a custome template page as a landing page. First create a new
 <?php //Template Name: Landing Page ?>
 ```
 
-Then copy the index.php code and paste it inside this new file. Because I want to create a landing page with a full width hero image I created a custom header-{name}.php partial called header-landing.php and placed it in the same directory as the rest. Now I add the function to call this new file by replacing the `get_header()`` with
+Then copy the index.php code and paste it inside this new file. Because I want to create a landing page with a full width hero image I created a custom [header-{name}.php](https://developer.wordpress.org/reference/functions/get_header/) partial called header-landing.php and placed it in the same directory as the rest. Now I add the function to call this new file by replacing the `get_header()`` with
 
 ```php
 <?php get_header('landing'); ?>
+```
+
+Or if I decide to put my partials in a folder to better organize and keep the main directory clean then I create a folder called partials and use [get_template_part( $slug, $name );](https://developer.wordpress.org/reference/functions/get_template_part/)
+
+```php
+<?php get_template_part( 'partials/header', 'landing' ); ?>
 ```
 
 I then copy the code from header.php into header-landing.php and make a few basic changes to check that its taking. I removed the site title and tagline and also have the chance to change the nav class to make it transparent and on top of the hero image if I choose to. The full code fore header-landing.php is
