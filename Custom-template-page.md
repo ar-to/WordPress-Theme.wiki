@@ -34,7 +34,7 @@ I then copy the code from header.php into header-landing.php and make a few basi
 </div>
 ```
 
-Now back on the landing-template.php I added the code for adding and styling the [feature image](https://github.com/ar-to/WordPress-Theme/wiki/Feature-Image) above and outside the loop since I want it to take up the entire header area. Also I will copy this code above and outside the `container` class since in Bootstrap it centers the div with equal margin in the browser and also because I want this image to take up the entire width of the browser. The complete code for landing-template.php is
+Now back on the landing-template.php I added the code for adding and styling the [feature image](https://github.com/ar-to/WordPress-Theme/wiki/Feature-Image) above and outside the loop since I want it to take up the entire header area. Also I will copy this code above and outside the `container` class since in Bootstrap it centers the div with equal margin in the browser and also because I want this image to take up the entire width of the browser. I also added `the_title()` hyperlink inside the div for the feature image to see it inside the hero image. The complete code for landing-template.php is
 
 ```php
 
@@ -43,9 +43,10 @@ Now back on the landing-template.php I added the code for adding and styling the
 <!--site title and tagline-->
 
 <!--//feature image hero-->
-          <?php $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' );?>
+            <?php $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' );?>
         <div id="post" class="feature-image-landing" style="background-image: url('<?php echo $thumb['0'];?>');">
         <p class="test-class">text demo</p>
+        <h2><a href="<?php the_permalink(); //returns url of current post ?>"><?php the_title(); //shows post title ?></a></h2>
         </div>
 
 <div class="container">
