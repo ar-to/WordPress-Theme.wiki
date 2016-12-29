@@ -51,7 +51,7 @@ Unfortunately, this does not work if an image needs to be responsive or have cus
 ```php
 <div class="col-md-12 well">
   <?php $thumb = wp_get_attachment_image_src( get_post_thumbnail_id($post->ID), 'full' );?>
-<div id="post" class"feature-image" style="background-image: url('<?php echo $thumb['0'];?>')">
+<div id="post" class="feature-image" style="background-image: url('<?php echo $thumb['0'];?>')">
 <p>text demo</p>
 </div>
 </div>
@@ -69,4 +69,18 @@ I then styled the `feature-image` class with the following css since it did not 
 ```
 
 ![fi_1](https://github.com/ar-to/WordPress-Theme/blob/master/tutorial-images/fi_1.png)
+
+Other code that may help but my test did not yield what I needed
+
+```php
+<?php
+//returns image url
+        $image = wp_get_attachment_url( get_post_thumbnail_id($post->ID) );
+        echo $image;
+?>
+<!--echoes image url but did not show image; need more testing-->
+<div id="custom-bg" style="background-image: url('<?php echo wp_get_attachment_url( get_post_thumbnail_id($post->ID) ); ?>')"></div>
+      <div id="custom-bg" style="background-image: url('http://example.dev/wp-content/uploads/2016/12/bg_02.jpg');"></div>
+    </div>
+```
 
