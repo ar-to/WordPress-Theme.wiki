@@ -8,3 +8,4 @@ Theme Dev Tutorials
 - Extras
  - [Post Pagination](https://github.com/ar-to/WordPress-Theme/wiki/Post-Pagination)
  - [Navigation](https://github.com/ar-to/WordPress-Theme/wiki/Navigation)
+ - [Feature Image](https://github.com/ar-to/WordPress-Theme/wiki/Feature-Image)
