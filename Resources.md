@@ -47,7 +47,7 @@ Get directories:
     <?php echo plugin_dir_url();?>
 ```
 
-These return the following 
+To find the plugin or theme directories see [codex](https://codex.wordpress.org/Determining_Plugin_and_Content_Directories), [require vs include](http://stackoverflow.com/questions/2418473/difference-between-require-include-and-include-once). These return the following 
 
 ```html
 http://example.dev/wp-content/themes/basictheme/css
