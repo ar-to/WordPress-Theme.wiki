@@ -61,3 +61,6 @@ http://example.dev/wp-content/themes/basictheme
 http://example.dev/wp-content/plugins/
 
 ```
+
+Functions.php
+ - [Sitepoint](https://www.sitepoint.com/wordpress-easy-administration-plugin-1/) --List of customizing functions for admin
