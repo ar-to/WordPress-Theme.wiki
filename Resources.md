@@ -64,3 +64,6 @@ http://example.dev/wp-content/plugins/
 
 Functions.php
  - [Sitepoint](https://www.sitepoint.com/wordpress-easy-administration-plugin-1/) --List of customizing functions for admin
+
+Customization API
+ - [Codex](https://codex.wordpress.org/Theme_Customization_API)
