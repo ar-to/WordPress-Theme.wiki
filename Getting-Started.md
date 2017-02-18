@@ -1,10 +1,10 @@
 The getting started process can be outlined in the following:
 
-1. Create theme folder "name"
+1. [Create theme folder "name"](#1folder-name-basictheme) 
 2. Create index.php & style.css
 3. Add folder to wp-contents/themes
 4. Add Bootstrap links; see [Bootstrap](http://getbootstrap.com) via functions.php
-5. Begin splitting index.php into [template files](https://developer.wordpress.org/themes/basics/template-files/), [template partials](https://developer.wordpress.org/themes/basics/template-files/#template-partials) according to Wordpress [template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/) and [template tags](https://developer.wordpress.org/themes/basics/template-tags/).
+5. [Begin splitting](#5) index.php into [template files](https://developer.wordpress.org/themes/basics/template-files/), [template partials](https://developer.wordpress.org/themes/basics/template-files/#template-partials) according to Wordpress [template hierarchy](https://developer.wordpress.org/themes/basics/template-hierarchy/) and [template tags](https://developer.wordpress.org/themes/basics/template-tags/).
 
 ###1.Folder name: basictheme
 ###2.Index.php & style.css
